@@ -1,4 +1,4 @@
-# Datum Prototyping 1.1 – migration of known legacy URLs.
+# Datum Prototyping 1.2 – migration of known legacy URLs.
 # Apache-compatible PHP hosting only. Merge with existing custom rules if present.
 ErrorDocument 404 /404.html
 <IfModule mod_rewrite.c>
@@ -19,4 +19,22 @@ RewriteRule ^en/materials\.html$ /en/#praktisk [R=301,L,NE]
 RewriteRule ^en/3d\-printing\.html$ /en/#ydelser [R=301,L,NE]
 RewriteCond %{THE_REQUEST} "\s/+en/index\.html(?:[?\s])" [NC]
 RewriteRule ^en/index\.html$ /en/ [R=301,L]
+RewriteRule ^ydelser\.html$ /#ydelser [R=301,L,NE]
+RewriteRule ^service\.html$ /#ydelser [R=301,L,NE]
+RewriteRule ^skoler\.html$ /#om [R=301,L,NE]
+RewriteRule ^fejlfinding\.html$ /#fejlfinding [R=301,L,NE]
+RewriteRule ^printererfaring\.html$ /#erfaring [R=301,L,NE]
+RewriteRule ^referencer\.html$ /#erfaring [R=301,L,NE]
+RewriteRule ^cases\.html$ /#erfaring [R=301,L,NE]
+RewriteRule ^case\-craftbot\-xl\.html$ /#erfaring [R=301,L,NE]
+RewriteRule ^case\-prusa\-mk3s\.html$ /#erfaring [R=301,L,NE]
+RewriteRule ^en/services\.html$ /en/#ydelser [R=301,L,NE]
+RewriteRule ^en/service\.html$ /en/#ydelser [R=301,L,NE]
+RewriteRule ^en/schools\.html$ /en/#om [R=301,L,NE]
+RewriteRule ^en/troubleshooting\.html$ /en/#fejlfinding [R=301,L,NE]
+RewriteRule ^en/printer\-experience\.html$ /en/#erfaring [R=301,L,NE]
+RewriteRule ^en/references\.html$ /en/#erfaring [R=301,L,NE]
+RewriteRule ^en/cases\.html$ /en/#erfaring [R=301,L,NE]
+RewriteRule ^en/case\-craftbot\-xl\.html$ /en/#erfaring [R=301,L,NE]
+RewriteRule ^en/case\-prusa\-mk3s\.html$ /en/#erfaring [R=301,L,NE]
 </IfModule>
