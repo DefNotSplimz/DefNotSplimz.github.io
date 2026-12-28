@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#111313">
-  <meta name="robots" content="index,follow,max-image-preview:large">
+  <meta name="theme-color" content="#0b0b0b">
+  <meta name="robots" content="noindex,nofollow">
   <meta name="description" content="Datum Prototyping helps schools and institutions with FDM 3D printer servicing, troubleshooting, repair and calibration. Visits by arrangement.">
   <title>3D printer service for schools and institutions | Datum Prototyping</title>
   <link rel="canonical" href="https://datumprototyping.dk/en/">
@@ -14,6 +14,7 @@
 
   <link rel="icon" href="../favicon.ico" sizes="any">
   <link rel="icon" href="../assets/brand/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../assets/brand/favicon-48.png" type="image/png" sizes="48x48">
   <link rel="icon" href="../assets/brand/favicon-32.png" type="image/png" sizes="32x32">
   <link rel="icon" href="../assets/brand/favicon-16.png" type="image/png" sizes="16x16">
   <link rel="icon" href="../assets/brand/icon-192.png" type="image/png" sizes="192x192">
@@ -32,16 +33,17 @@
   <meta property="og:image:type" content="image/jpeg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Datum Prototyping. Your printers. My passion. 3D printer service for schools and institutions. Concept illustration of a 3D printer.">
+  <meta property="og:image:alt" content="Datum Prototyping. Your printers. My passion. Silver Titanium Datum monogram on a black relief background.">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="3D printer service for schools and institutions | Datum Prototyping">
   <meta name="twitter:description" content="Datum Prototyping helps schools and institutions with FDM 3D printer servicing, troubleshooting, repair and calibration. Visits by arrangement.">
   <meta name="twitter:image" content="https://datumprototyping.dk/assets/brand/og-image-en.jpg">
-  <meta name="twitter:image:alt" content="Datum Prototyping. Your printers. My passion. 3D printer service for schools and institutions. Concept illustration of a 3D printer.">
+  <meta name="twitter:image:alt" content="Datum Prototyping. Silver Titanium Datum monogram on a black relief background.">
   <link rel="preload" href="../assets/fonts/space-400.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../assets/style.css?v=1.1.0">
+
+  <link rel="stylesheet" href="../assets/site.css?v=0.8.0">
   <script defer src="../assets/contact-en.js?v=1.1.0"></script>
-  <script defer src="../assets/motion.js?v=1.1.0"></script>
+  <script defer src="../assets/motion.js?v=0.8.0"></script>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -132,21 +134,24 @@
   ]
 }
   </script>
+
+  <script defer src="../assets/depth/depth.js"></script>
+
+
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header frame">
   <a href="#forside" class="brand" aria-label="Datum Prototyping, homepage">
-    <img src="../assets/mark.svg" width="38" height="34" alt=""><span>Datum <strong>Prototyping</strong></span>
+    <img src="../assets/brand/datum-monogram-silver.svg" width="38" height="34" alt=""><span>Datum <strong>Prototyping</strong></span>
   </a>
   <nav aria-label="Main navigation"><a href="#om">About Datum</a><a href="#ydelser">Services</a><a href="#erfaring">Experience</a><a href="#forloeb">Process</a></nav>
   <div class="header-actions"><a class="header-link" href="#kontakt">Contact</a><div class="language-switch" role="group" aria-label="Language selection"><a href="../index.html" lang="da" hreflang="da" aria-label="Danish" >DA</a><a href="./index.html" lang="en" hreflang="en" aria-label="English" aria-current="page">EN</a></div></div>
 </header>
 <main id="main">
 <section class="hero frame" id="forside">
-  <div class="hero-image">
-    <img alt="Concept illustration of a stationary FDM printer on a workbench" src="../assets/hero.webp" srcset="../assets/hero-small.webp 700w, ../assets/hero.webp 1440w" sizes="(max-width: 900px) 100vw, 65vw" width="1440" height="960" fetchpriority="high" decoding="async">
-    <span class="image-caption">Concept illustration</span>
+  <div class="hero-visual">
+    <div class="hero-image"><img src="../assets/depth/titanium.webp" alt="Datum monogram in silver titanium" width="800" height="800" fetchpriority="high" decoding="async"></div>
   </div>
   <div class="hero-content">
     <p class="audience">3D printer service for schools and institutions</p>
@@ -156,7 +161,8 @@
   </div>
 </section>
 <section id="om" class="about section frame">
-  <div class="about-mark" aria-hidden="true"><img src="../assets/mark.svg" alt="" width="160" height="142"></div>
+  <div class="depth-field depth-field--about" aria-hidden="true"><img src="../assets/depth/strata.webp" srcset="../assets/depth/strata-small.webp 840w, ../assets/depth/strata.webp 1260w" sizes="100vw" alt="" width="1260" height="720" loading="lazy" decoding="async"></div>
+  <figure class="about-mark"><img class="about-printer" src="../assets/hero.webp" srcset="../assets/hero-small.webp 700w, ../assets/hero.webp 1440w" sizes="(max-width: 900px) 90vw, 37vw" alt="Concept illustration of a stationary FDM printer on a workbench" width="1440" height="960" loading="lazy" decoding="async"><figcaption>Concept illustration</figcaption></figure>
   <div class="about-copy"><p class="kicker">The person behind Datum</p><h2>It started at my own school.</h2>
   <p>During my training, I have seen how 3D printers that could otherwise be valuable teaching resources can end up sitting unused when they do not work properly.</p>
   <p>My interest in technology and curiosity about 3D printing have led me to take the initiative on several occasions to investigate, service and improve the school's printers. It has been exciting to discover how much there is to learn from each printer and the different challenges it presents.</p>
@@ -165,6 +171,8 @@
   </div>
 </section>
 <section class="services section frame" id="ydelser" aria-labelledby="services-title">
+  <div class="depth-field depth-field--services" aria-hidden="true"><img src="../assets/depth/cascade.webp" srcset="../assets/depth/cascade-small.webp 840w, ../assets/depth/cascade.webp 1260w" sizes="100vw" alt="" width="1260" height="720" loading="lazy" decoding="async"></div>
+  <div class="depth-field depth-field--services-tail" aria-hidden="true"><img src="../assets/depth/strata.webp" srcset="../assets/depth/strata-small.webp 840w, ../assets/depth/strata.webp 1260w" sizes="100vw" alt="" width="1260" height="720" loading="lazy" decoding="async"></div>
   <div class="section-aside"><p class="kicker">How I can help</p><h2 id="services-title">Small adjustments can make a big difference.</h2><p>Whether your printers have been sitting unused, produce poor prints or simply need an inspection, I would be happy to help determine what is needed.</p><p class="service-multiple">If you have several 3D printers, I can also inspect them during the same visit, depending on the scope of the work.</p></div>
   <div class="service-list">
     <article id="vedligehold"><div class="service-symbol" aria-hidden="true"><span class="rings"></span></div><div><h3>Maintenance and condition checks</h3><p>3D printers wear over time, especially when used by many different people. I assess the printer's mechanical condition, clean relevant components, check the axes, belts, moving parts and lubrication, and examine the build plate and nozzle. The aim is to identify problems before they develop and give you a better understanding of the printer's condition.</p></div></article>
@@ -176,6 +184,7 @@
   </div>
 </section>
 <section class="experience section" id="erfaring">
+  <div class="depth-field depth-field--experience" aria-hidden="true"><img src="../assets/depth/channel.webp" srcset="../assets/depth/channel-small.webp 840w, ../assets/depth/channel.webp 1260w" sizes="100vw" alt="" width="1260" height="720" loading="lazy" decoding="async"></div>
   <div class="experience-inner frame">
     <div class="experience-visual"><div class="experience-image"><img src="../assets/detail.webp" width="800" height="533" alt="Concept illustration of a nozzle and test print" loading="lazy" decoding="async"><span class="image-caption">Concept illustration</span></div></div>
     <div class="experience-copy"><p class="kicker">Hands-on experience</p><h2>From the school workshop.</h2><p>Much of my experience with 3D printer service so far comes from working at my own school. On my own initiative, I have worked on various printers that had been sitting unused, had recurring problems or needed routine maintenance.</p><p>This has allowed me to work with different designs, printer brands and types of faults in an environment where several people use the printers during daily teaching.</p>
@@ -188,6 +197,7 @@
   </div>
 </section>
 <section class="process section frame" id="forloeb">
+  <div class="depth-field depth-field--process" aria-hidden="true"><img src="../assets/depth/strata.webp" srcset="../assets/depth/strata-small.webp 840w, ../assets/depth/strata.webp 1260w" sizes="100vw" alt="" width="1260" height="720" loading="lazy" decoding="async"></div>
   <div class="process-head"><p class="kicker">How it works</p><h2>It starts with a conversation.</h2><p>You do not need to have identified a particular fault or prepared a full description of the task before contacting me. Perhaps you simply have some printers that could use an inspection. Together, we can establish whether I can help.</p></div>
   <ol class="timeline timeline-four">
     <li><span class="node" aria-hidden="true"></span><h3>The initial enquiry</h3><p>Tell me a little about your printers, their condition and any issues. I will make an initial assessment to see whether I can help by email or whether a visit would make more sense.</p></li>
@@ -198,12 +208,13 @@
   <div class="cooperation"><div><h3>No ongoing commitments.</h3><p>I am happy to help with individual tasks as well as periodic inspections. The arrangement is tailored to your needs and does not require a fixed service agreement.</p><p>I am also open to longer-term cooperation with schools and institutions, where I can contribute to the ongoing maintenance of their printers while continuing to develop my professional skills.</p></div><a class="quiet-link" href="#dokumentation">See what you receive after the work</a></div>
 </section>
 <section class="documentation section frame" id="dokumentation">
+  <div class="depth-field depth-field--documentation" aria-hidden="true"><img src="../assets/depth/cascade.webp" srcset="../assets/depth/cascade-small.webp 840w, ../assets/depth/cascade.webp 1260w" sizes="100vw" alt="" width="1260" height="720" loading="lazy" decoding="async"></div>
   <div class="documentation-intro"><p class="kicker">Documentation and follow-up</p><h2>You should know what has been done.</h2><p>For me, a task is not necessarily complete simply because the printer works again. It is also important that you understand what has been checked, what changes have been made and what you should pay attention to in the future.</p></div>
   <div class="report document-report">
     <div><h3>Service report</h3><p>After the work is completed, you receive an individual service report for each printer. The report is tailored to the specific task and the printer's condition.</p>
     <ul class="report-list"><li>Identification of the printer and its initial condition.</li><li>Description of observed faults and issues.</li><li>Service work, adjustments and any replacements carried out.</li><li>Results of calibrations, functional tests and test prints.</li><li>Any unresolved issues or matters requiring follow-up.</li><li>Recommendations for maintenance and future use.</li></ul></div>
     <div><details class="report-details"><summary><span>See the 12 inspection points</span><i class="plus" aria-hidden="true"></i></summary><div class="detail-body"><p>The inspection is adapted to the specific printer and its condition. Not every check can be completed on a faulty or unsafe printer.</p><ol class="check-list"><li>Visual inspection, cables and connectors.</li><li>Axes, movement and mechanical play.</li><li>Belts and belt tension.</li><li>Fastenings and lubrication.</li><li>Extruder and filament path.</li><li>Nozzle and hotend.</li><li>Build plate and adhesion.</li><li>Cooling and ventilation.</li><li>Temperature and stability.</li><li>Calibration and first layer.</li><li>Firmware, settings and print profiles.</li><li>Functional testing, test prints and documentation.</li></ol></div></details>
-    <a class="report-link" href="../docs/Datum_Service_Report_Example.pdf" target="_blank" rel="noopener" aria-label="Example service report (PDF, opens in a new tab)"><span class="pdf-icon" aria-hidden="true">PDF</span><span>Example service report<small>Fictional example · PDF</small></span></a>
+    <a class="report-link" href="../docs/Datum_Service_Report_Example.pdf" target="_blank" rel="noopener" aria-label="Example service report (PDF, opens in a new tab)"><span class="report-preview" aria-hidden="true"><img src="../assets/report-preview-en.webp" width="460" height="650" alt="" loading="lazy" decoding="async"></span><span class="report-link-label"><span class="pdf-icon" aria-hidden="true">PDF</span><span>Example service report<small>Fictional example · PDF</small></span></span></a>
     </div>
   </div>
   <div class="doc-benefits"><article><h3>Combined status overview</h3><p>When several printers are inspected, you also receive a combined status overview so teachers and workshop staff can easily see the condition of their equipment, any outstanding work and recommendations.</p></article>
@@ -211,6 +222,7 @@
   <article><h3>Guidance for everyday use</h3><p>Where relevant, I include specific recommendations for teachers and students on correct operation, routine maintenance and preventing recurring faults.</p></article></div>
 </section>
 <section class="practical section frame" id="praktisk">
+  <div class="depth-field depth-field--practical" aria-hidden="true"><img src="../assets/depth/channel.webp" srcset="../assets/depth/channel-small.webp 840w, ../assets/depth/channel.webp 1260w" sizes="100vw" alt="" width="1260" height="720" loading="lazy" decoding="async"></div>
   <div class="practical-title"><p class="kicker">Practical information</p><h2>Good to know before contacting me.</h2></div>
   <div class="compact-questions">
     <details><summary><span>Which 3D printers do I work with?</span><i class="plus" aria-hidden="true"></i></summary><div class="detail-body"><p>My focus is on FDM printers. The brands I have worked with so far are Prusa, Creality, CraftBot and Bambu Lab. I continually learn about other brands and models and am therefore open to tasks involving printers I have not worked with before. Resin printers and industrial metal printers are outside my current focus.</p></div></details>
@@ -223,6 +235,8 @@
   </div>
 </section>
 <section id="kontakt" class="contact section">
+  <div class="depth-field depth-field--contact" aria-hidden="true"><img src="../assets/depth/confluence.webp" srcset="../assets/depth/confluence-small.webp 840w, ../assets/depth/confluence.webp 1260w" sizes="100vw" alt="" width="1260" height="720" loading="lazy" decoding="async"></div>
+  <div class="depth-field depth-field--contact-tail" aria-hidden="true"><img src="../assets/depth/cascade.webp" srcset="../assets/depth/cascade-small.webp 840w, ../assets/depth/cascade.webp 1260w" sizes="100vw" alt="" width="1260" height="720" loading="lazy" decoding="async"></div>
   <div class="contact-inner frame">
     <div class="contact-top"><div><p class="kicker">Contact</p><h2>Let's find out if I can help.</h2><p>Do you have questions about your 3D printers, need an inspection or want to explore working together? You are very welcome to contact me. You do not need to know in advance exactly what is wrong or what kind of help you need.</p></div><div class="mail-guide"><p class="kicker">Email address</p><p class="email-address" id="email-address">DatumPrototyping@<wbr>gmail.com</wbr></p><p>You are also welcome to send an ordinary email without using the template.</p></div></div>
     <details id="mail-form" class="draft-details" open><summary><span>Would you like help writing your email?</span><i class="plus" aria-hidden="true"></i></summary><div class="draft-body">
@@ -248,6 +262,6 @@
   </div>
 </section>
 </main>
-<footer class="frame"><a class="brand" href="#forside"><img src="../assets/mark.svg" width="30" height="27" alt=""><span>Datum <strong>Prototyping</strong></span></a><p>3D printer service for schools and institutions</p><a href="#forside" class="quiet-link">Back to top</a></footer>
+<footer class="frame"><a class="brand" href="#forside"><img src="../assets/brand/datum-monogram-silver.svg" width="30" height="27" alt=""><span>Datum <strong>Prototyping</strong></span></a><p>3D printer service for schools and institutions</p><a href="#forside" class="quiet-link">Back to top</a></footer>
 </body>
 </html>

@@ -1,0 +1,11 @@
+DATUM PROTOTYPING — PRECISION / BRANDPASS 09
+
+Åbn index.html lokalt. Godkendt Refinement 08, nu med Precision-assets.
+- Alle website-logoer, favicon-størrelser, app-ikoner, DA/EN OG-billeder og manifestfarver er opdateret.
+- DA/EN 404 er selvstændige og matcher Precision. Ruter virker også lokalt via eksisterende fallback.
+- Begge tresiders fiktive eksempelrapporter er farvetilpasset; tekst, dokumentlayout, sideantal og oprindelig logoform er bevaret. Website-miniaturerne viser de opdaterede PDF'er.
+- Originale 3D- og printerbilleder bevarer godkendt rendering; de fremstår monokromt via eksisterende CSS.
+- Navn findes kun i den separate private e-mail-brandpakke.
+
+KUN LOKAL PREVIEW. Hovedsiderne er fortsat noindex; CNAME er udeladt. Intet publiceres automatisk.
+Fuld visuel browserkontrol på faktiske enheder afventer.

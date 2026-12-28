@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#111313">
-  <meta name="robots" content="index,follow,max-image-preview:large">
+  <meta name="theme-color" content="#0b0b0b">
+  <meta name="robots" content="noindex,nofollow">
   <meta name="description" content="Datum Prototyping hjælper skoler og institutioner med service, fejlfinding, reparation og kalibrering af FDM-3D-printere. Besøg efter aftale.">
   <title>3D-printerservice til skoler og institutioner | Datum Prototyping</title>
   <link rel="canonical" href="https://datumprototyping.dk/">
@@ -14,6 +14,7 @@
 
   <link rel="icon" href="favicon.ico" sizes="any">
   <link rel="icon" href="assets/brand/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/brand/favicon-48.png" type="image/png" sizes="48x48">
   <link rel="icon" href="assets/brand/favicon-32.png" type="image/png" sizes="32x32">
   <link rel="icon" href="assets/brand/favicon-16.png" type="image/png" sizes="16x16">
   <link rel="icon" href="assets/brand/icon-192.png" type="image/png" sizes="192x192">
@@ -32,16 +33,17 @@
   <meta property="og:image:type" content="image/jpeg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Datum Prototyping. Jeres printere. Min passion. 3D-printerservice til skoler og institutioner. Konceptillustration af en 3D-printer.">
+  <meta property="og:image:alt" content="Datum Prototyping. Jeres printere. Min passion. Datum-monogram i sølvfarvet titanium på sort reliefbaggrund.">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="3D-printerservice til skoler og institutioner | Datum Prototyping">
   <meta name="twitter:description" content="Datum Prototyping hjælper skoler og institutioner med service, fejlfinding, reparation og kalibrering af FDM-3D-printere. Besøg efter aftale.">
   <meta name="twitter:image" content="https://datumprototyping.dk/assets/brand/og-image.jpg">
-  <meta name="twitter:image:alt" content="Datum Prototyping. Jeres printere. Min passion. Konceptillustration af en 3D-printer.">
+  <meta name="twitter:image:alt" content="Datum Prototyping. Datum-monogram i sølvfarvet titanium på sort reliefbaggrund.">
   <link rel="preload" href="assets/fonts/space-400.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/style.css?v=1.1.0">
+
+  <link rel="stylesheet" href="assets/site.css?v=0.8.0">
   <script defer src="assets/contact.js?v=1.1.0"></script>
-  <script defer src="assets/motion.js?v=1.1.0"></script>
+  <script defer src="assets/motion.js?v=0.8.0"></script>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -132,21 +134,24 @@
   ]
 }
   </script>
+
+  <script defer src="assets/depth/depth.js"></script>
+
+
 </head>
 <body>
 <a class="skip" href="#main">Gå til indhold</a>
 <header class="site-header frame">
   <a href="#forside" class="brand" aria-label="Datum Prototyping, forside">
-    <img src="assets/mark.svg" width="38" height="34" alt=""><span>Datum <strong>Prototyping</strong></span>
+    <img src="assets/brand/datum-monogram-silver.svg" width="38" height="34" alt=""><span>Datum <strong>Prototyping</strong></span>
   </a>
   <nav aria-label="Hovedmenu"><a href="#om">Om Datum</a><a href="#ydelser">Ydelser</a><a href="#erfaring">Erfaring</a><a href="#forloeb">Forløb</a></nav>
   <div class="header-actions"><a class="header-link" href="#kontakt">Kontakt</a><div class="language-switch" role="group" aria-label="Sprogvalg"><a href="./index.html" lang="da" hreflang="da" aria-label="Dansk" aria-current="page">DA</a><a href="./en/index.html" lang="en" hreflang="en" aria-label="Engelsk" >EN</a></div></div>
 </header>
 <main id="main">
 <section class="hero frame" id="forside">
-  <div class="hero-image">
-    <img alt="Konceptillustration af en stationær FDM-printer på et arbejdsbord" src="assets/hero.webp" srcset="assets/hero-small.webp 700w, assets/hero.webp 1440w" sizes="(max-width: 900px) 100vw, 65vw" width="1440" height="960" fetchpriority="high" decoding="async">
-    <span class="image-caption">Konceptillustration</span>
+  <div class="hero-visual">
+    <div class="hero-image"><img src="assets/depth/titanium.webp" alt="Datum-monogram i sølvfarvet titanium" width="800" height="800" fetchpriority="high" decoding="async"></div>
   </div>
   <div class="hero-content">
     <p class="audience">3D-printerservice til skoler og institutioner</p>
@@ -156,7 +161,8 @@
   </div>
 </section>
 <section id="om" class="about section frame">
-  <div class="about-mark" aria-hidden="true"><img src="assets/mark.svg" alt="" width="160" height="142"></div>
+  <div class="depth-field depth-field--about" aria-hidden="true"><img src="assets/depth/strata.webp" srcset="assets/depth/strata-small.webp 840w, assets/depth/strata.webp 1260w" sizes="100vw" alt="" width="1260" height="720" loading="lazy" decoding="async"></div>
+  <figure class="about-mark"><img class="about-printer" src="assets/hero.webp" srcset="assets/hero-small.webp 700w, assets/hero.webp 1440w" sizes="(max-width: 900px) 90vw, 37vw" alt="Konceptillustration af en stationær FDM-printer på et arbejdsbord" width="1440" height="960" loading="lazy" decoding="async"><figcaption>Konceptillustration</figcaption></figure>
   <div class="about-copy"><p class="kicker">Mennesket bag Datum</p><h2>Det begyndte på min egen skole.</h2>
   <p>Gennem min uddannelse har jeg oplevet, hvordan 3D-printere, der ellers kunne være værdifulde i undervisningen, kan ende med at stå ubrugt, når de ikke fungerer ordentligt.</p>
   <p>Min interesse for teknik og nysgerrighed omkring 3D-print har flere gange fået mig til selv at tage initiativ til at undersøge, servicere og forbedre skolens printere. Det har været spændende at opdage, hvor meget man kan lære af hver enkelt printer og de forskellige udfordringer, der følger med.</p>
@@ -165,6 +171,8 @@
   </div>
 </section>
 <section class="services section frame" id="ydelser" aria-labelledby="services-title">
+  <div class="depth-field depth-field--services" aria-hidden="true"><img src="assets/depth/cascade.webp" srcset="assets/depth/cascade-small.webp 840w, assets/depth/cascade.webp 1260w" sizes="100vw" alt="" width="1260" height="720" loading="lazy" decoding="async"></div>
+  <div class="depth-field depth-field--services-tail" aria-hidden="true"><img src="assets/depth/strata.webp" srcset="assets/depth/strata-small.webp 840w, assets/depth/strata.webp 1260w" sizes="100vw" alt="" width="1260" height="720" loading="lazy" decoding="async"></div>
   <div class="section-aside"><p class="kicker">Det kan jeg hjælpe med</p><h2 id="services-title">Små justeringer kan gøre en stor forskel.</h2><p>Uanset om jeres printere har stået ubrugt i længere tid, printer dårligt eller blot trænger til en gennemgang, vil jeg gerne hjælpe med at finde ud af, hvad der skal til.</p><p class="service-multiple">Har I flere 3D-printere, gennemgår jeg dem også gerne samlet ved samme besøg, afhængigt af opgavernes omfang.</p></div>
   <div class="service-list">
     <article id="vedligehold"><div class="service-symbol" aria-hidden="true"><span class="rings"></span></div><div><h3>Vedligeholdelse og driftstjek</h3><p>3D-printere bliver slidt med tiden, især når de bruges af mange forskellige mennesker. Jeg gennemgår printerens mekaniske tilstand, renser relevante komponenter, kontrollerer akser, remme, bevægelige dele og smøring samt undersøger printpladens og dysens tilstand. Formålet er at opdage problemer, inden de udvikler sig, og give jer et bedre overblik over printerens tilstand.</p></div></article>
@@ -176,6 +184,7 @@
   </div>
 </section>
 <section class="experience section" id="erfaring">
+  <div class="depth-field depth-field--experience" aria-hidden="true"><img src="assets/depth/channel.webp" srcset="assets/depth/channel-small.webp 840w, assets/depth/channel.webp 1260w" sizes="100vw" alt="" width="1260" height="720" loading="lazy" decoding="async"></div>
   <div class="experience-inner frame">
     <div class="experience-visual"><div class="experience-image"><img src="assets/detail.webp" width="800" height="533" alt="Konceptillustration af en dyse og et testprint" loading="lazy" decoding="async"><span class="image-caption">Konceptillustration</span></div></div>
     <div class="experience-copy"><p class="kicker">Praktisk erfaring</p><h2>Fra skolens værksted.</h2><p>En stor del af min hidtidige erfaring med 3D-printerservice kommer fra arbejdet på min egen skole. Her har jeg på eget initiativ arbejdet med forskellige printere, som enten har stået ubrugt, haft tilbagevendende problemer eller haft behov for almindelig vedligeholdelse.</p><p>Det har givet mig mulighed for at arbejde med forskellige konstruktioner, printermærker og fejltyper i et miljø, hvor printerne bruges af flere på tværs af den daglige undervisning.</p>
@@ -188,6 +197,7 @@
   </div>
 </section>
 <section class="process section frame" id="forloeb">
+  <div class="depth-field depth-field--process" aria-hidden="true"><img src="assets/depth/strata.webp" srcset="assets/depth/strata-small.webp 840w, assets/depth/strata.webp 1260w" sizes="100vw" alt="" width="1260" height="720" loading="lazy" decoding="async"></div>
   <div class="process-head"><p class="kicker">Sådan foregår det</p><h2>Det starter med en samtale.</h2><p>I behøver ikke have en konkret fejl eller en færdig opgavebeskrivelse for at kontakte mig. Måske har I bare nogle printere stående, som trænger til en gennemgang. Vi finder sammen ud af, om jeg kan hjælpe jer.</p></div>
   <ol class="timeline timeline-four">
     <li><span class="node" aria-hidden="true"></span><h3>Den første henvendelse</h3><p>Fortæl mig lidt om jeres printere, deres tilstand og eventuelle problemer. Jeg foretager en indledende vurdering og undersøger, om jeg kan hjælpe jer videre over mail, eller om et besøg vil give bedre mening.</p></li>
@@ -198,12 +208,13 @@
   <div class="cooperation"><div><h3>Ingen faste forpligtelser.</h3><p>Jeg hjælper gerne med både enkeltstående opgaver og løbende gennemgange. Samarbejdet tilpasses jeres behov og kræver ingen fast serviceaftale.</p><p>Jeg er også åben for længerevarende samarbejder med skoler og institutioner, hvor jeg løbende kan bidrage til vedligeholdelsen af deres printere og samtidig videreudvikle mine faglige kompetencer.</p></div><a class="quiet-link" href="#dokumentation">Se hvad I modtager efter arbejdet</a></div>
 </section>
 <section class="documentation section frame" id="dokumentation">
+  <div class="depth-field depth-field--documentation" aria-hidden="true"><img src="assets/depth/cascade.webp" srcset="assets/depth/cascade-small.webp 840w, assets/depth/cascade.webp 1260w" sizes="100vw" alt="" width="1260" height="720" loading="lazy" decoding="async"></div>
   <div class="documentation-intro"><p class="kicker">Dokumentation og opfølgning</p><h2>I skal vide, hvad der er blevet gjort.</h2><p>For mig er en opgave ikke nødvendigvis afsluttet, bare fordi printeren fungerer igen. Det er også vigtigt, at I har et overblik over, hvad der er blevet gennemgået, hvilke ændringer der er foretaget, og hvad I bør være opmærksomme på fremover.</p></div>
   <div class="report document-report">
     <div><h3>Servicerapport</h3><p>Efter afsluttet arbejde modtager I en individuel servicerapport for hver printer. Rapporten tilpasses den konkrete opgave og printerens tilstand.</p>
     <ul class="report-list"><li>Identifikation af printeren og dens oprindelige tilstand.</li><li>Beskrivelse af observerede fejl og problemstillinger.</li><li>Udførte serviceopgaver, justeringer og eventuelle udskiftninger.</li><li>Resultater af kalibreringer, funktionstests og testprint.</li><li>Eventuelle uløste problemer eller forhold, der kræver opfølgning.</li><li>Anbefalinger til vedligeholdelse og fremtidig brug.</li></ul></div>
     <div><details class="report-details"><summary><span>Se de 12 punkter i gennemgangen</span><i class="plus" aria-hidden="true"></i></summary><div class="detail-body"><p>Kontrollen tilpasses den konkrete printer og dens tilstand. Ikke alle punkter kan gennemføres på en defekt eller usikker printer.</p><ol class="check-list"><li>Visuel gennemgang, kabler og stik.</li><li>Akser, bevægelighed og mekanisk slør.</li><li>Remme og remspænding.</li><li>Fastgørelser og smøring.</li><li>Ekstruder og filamentvej.</li><li>Dyse og hotend.</li><li>Printplade og vedhæftning.</li><li>Køling og ventilation.</li><li>Temperatur og stabilitet.</li><li>Kalibrering og første lag.</li><li>Firmware, indstillinger og printprofiler.</li><li>Funktionstest, testprint og dokumentation.</li></ol></div></details>
-    <a class="report-link" href="docs/Datum_Servicerapport_Eksempel.pdf" target="_blank" rel="noopener" aria-label="Eksempel på servicerapport (PDF, åbner i ny fane)"><span class="pdf-icon" aria-hidden="true">PDF</span><span>Eksempel på servicerapport<small>Fiktiv eksempelopgave · PDF</small></span></a>
+    <a class="report-link" href="docs/Datum_Servicerapport_Eksempel.pdf" target="_blank" rel="noopener" aria-label="Eksempel på servicerapport (PDF, åbner i ny fane)"><span class="report-preview" aria-hidden="true"><img src="assets/report-preview-da.webp" width="460" height="650" alt="" loading="lazy" decoding="async"></span><span class="report-link-label"><span class="pdf-icon" aria-hidden="true">PDF</span><span>Eksempel på servicerapport<small>Fiktiv eksempelopgave · PDF</small></span></span></a>
     </div>
   </div>
   <div class="doc-benefits"><article><h3>Samlet statusoversigt</h3><p>Ved gennemgang af flere printere modtager I desuden en samlet statusoversigt, så undervisere og værkstedsansvarlige nemt kan danne sig et overblik over printerparkens tilstand, eventuelle udestående opgaver og anbefalinger.</p></article>
@@ -211,6 +222,7 @@
   <article><h3>Vejledning til den daglige brug</h3><p>Hvor det er relevant, inkluderer jeg konkrete anbefalinger til undervisere og elever om korrekt brug, almindelig vedligeholdelse og forebyggelse af tilbagevendende fejl.</p></article></div>
 </section>
 <section class="practical section frame" id="praktisk">
+  <div class="depth-field depth-field--practical" aria-hidden="true"><img src="assets/depth/channel.webp" srcset="assets/depth/channel-small.webp 840w, assets/depth/channel.webp 1260w" sizes="100vw" alt="" width="1260" height="720" loading="lazy" decoding="async"></div>
   <div class="practical-title"><p class="kicker">Praktisk information</p><h2>Godt at vide, inden I kontakter mig.</h2></div>
   <div class="compact-questions">
     <details><summary><span>Hvilke 3D-printere arbejder jeg med?</span><i class="plus" aria-hidden="true"></i></summary><div class="detail-body"><p>Mit fokus ligger på FDM-printere. De mærker, jeg har arbejdet med indtil videre, er Prusa, Creality, CraftBot og Bambu Lab. Jeg sætter mig løbende ind i andre mærker og modeller og er derfor også åben for opgaver med printere, jeg endnu ikke har arbejdet med. Resinprintere og industrielle metalprintere ligger uden for mit nuværende fokus.</p></div></details>
@@ -223,6 +235,8 @@
   </div>
 </section>
 <section id="kontakt" class="contact section">
+  <div class="depth-field depth-field--contact" aria-hidden="true"><img src="assets/depth/confluence.webp" srcset="assets/depth/confluence-small.webp 840w, assets/depth/confluence.webp 1260w" sizes="100vw" alt="" width="1260" height="720" loading="lazy" decoding="async"></div>
+  <div class="depth-field depth-field--contact-tail" aria-hidden="true"><img src="assets/depth/cascade.webp" srcset="assets/depth/cascade-small.webp 840w, assets/depth/cascade.webp 1260w" sizes="100vw" alt="" width="1260" height="720" loading="lazy" decoding="async"></div>
   <div class="contact-inner frame">
     <div class="contact-top"><div><p class="kicker">Kontakt</p><h2>Lad os finde ud af, om jeg kan hjælpe jer.</h2><p>Har I spørgsmål til jeres 3D-printere, brug for en gennemgang eller interesse i et samarbejde? Så er I meget velkomne til at kontakte mig. I behøver ikke på forhånd vide præcis, hvad der er galt, eller hvilken hjælp I har brug for.</p></div><div class="mail-guide"><p class="kicker">Kontaktadresse</p><p class="email-address" id="email-address">DatumPrototyping@<wbr>gmail.com</p><p>I er naturligvis også velkomne til at sende en almindelig mail uden at bruge skabelonen.</p></div></div>
     <details id="mail-form" class="draft-details" open><summary><span>Vil I have hjælp til at formulere mailen?</span><i class="plus" aria-hidden="true"></i></summary><div class="draft-body">
@@ -248,6 +262,6 @@
   </div>
 </section>
 </main>
-<footer class="frame"><a class="brand" href="#forside"><img src="assets/mark.svg" width="30" height="27" alt=""><span>Datum <strong>Prototyping</strong></span></a><p>3D-printerservice til skoler og institutioner</p><a href="#forside" class="quiet-link">Til toppen</a></footer>
+<footer class="frame"><a class="brand" href="#forside"><img src="assets/brand/datum-monogram-silver.svg" width="30" height="27" alt=""><span>Datum <strong>Prototyping</strong></span></a><p>3D-printerservice til skoler og institutioner</p><a href="#forside" class="quiet-link">Til toppen</a></footer>
 </body>
 </html>
